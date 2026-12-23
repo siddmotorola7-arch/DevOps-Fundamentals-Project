@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>DevOps Fundamentals Mini Project</title>
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: 'Segoe UI', Arial, sans-serif;
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 25px;
+        background: linear-gradient(135deg, #101c3a, #164e83, #087e9c);
+        color: #222;
+      }
+
+      .card {
+        width: 100%;
+        max-width: 850px;
+        background: #ffffff;
+        padding: 55px 50px;
+        border-radius: 18px;
+        box-shadow: 0 20px 60px rgba(0, 0, 0, 0.25);
+        position: relative;
+        overflow: hidden;
+        transition: transform 0.3s ease;
+      }
+
+      .card:hover {
+        transform: translateY(-5px);
+      }
+
+      .top-line {
+        width: 75px;
+        height: 5px;
+        background: linear-gradient(90deg, #0f62fe, #00b4d8);
+        border-radius: 10px;
+        margin-bottom: 30px;
+      }
+
+      h1 {
+        font-size: 32px;
+        line-height: 1.4;
+        color: #142b4a;
+        margin-bottom: 35px;
+        font-weight: 700;
+      }
+
+      .details {
+        display: flex;
+        flex-direction: column;
+        gap: 18px;
+      }
+
+      .detail-item {
+        padding: 17px 20px;
+        background: #f5f8fc;
+        border-left: 4px solid #0f62fe;
+        border-radius: 7px;
+        font-size: 16px;
+        transition: all 0.3s ease;
+      }
+
+      .detail-item:hover {
+        background: #eaf2ff;
+        transform: translateX(5px);
+      }
+
+      strong {
+        color: #164e83;
+        display: inline-block;
+        min-width: 145px;
+      }
+
+      .banner {
+        margin-top: 35px;
+        padding: 20px;
+        background: linear-gradient(110deg, #0f62fe, #087e9c);
+        color: #fff;
+        font-size: 17px;
+        font-weight: 600;
+        text-align: center;
+        border-radius: 9px;
+        letter-spacing: 0.5px;
+        box-shadow: 0 6px 15px rgba(15, 98, 254, 0.25);
+      }
+
+      @media (max-width: 600px) {
+        .card {
+          padding: 35px 22px;
+        }
+
+        h1 {
+          font-size: 24px;
+        }
+
+        .detail-item {
+          font-size: 14px;
+        }
+
+        strong {
+          min-width: auto;
+          display: block;
+          margin-bottom: 6px;
+        }
+      }
+    </style>
+
+  </head>
+
+  <body>
+
+    <div class="card">
+
+      <div class="top-line"></div>
+
+      <h1>
+        Cloud-Based Linux Server Deployment with GitHub Version Control and Automation
+      </h1>
+
+      <div class="details">
+
+        <div class="detail-item">
+          <strong>Student Name:</strong> Siddharth Shashikant Mhade
+        </div>
+
+        <div class="detail-item">
+          <strong>Project Title:</strong> Cloud-Based Linux Server Deployment with GitHub Version Control and Automation
+        </div>
+
+        <div class="detail-item">
+          <strong>Batch Code:</strong> A531
+        </div>
+
+        <div class="detail-item">
+          <strong>Current Date:</strong>
+          <span id="currentDate"></span>
+        </div>
+
+      </div>
+
+      <div class="banner">
+        Hosted on AWS Ubuntu Server
+      </div>
+
+    </div>
+    <script>
+      const today = new Date();
+      const options = {
+        day: '2-digit',
+        month: 'long',
+        year: 'numeric'
+      };
+      document.getElementById("currentDate").textContent =
+        today.toLocaleDateString('en-IN', options);
+    </script>
+  </body>
+</html>
