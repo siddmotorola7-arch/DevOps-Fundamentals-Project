@@ -1,0 +1,30 @@
+==========================================
+       LINUX SYSTEM LOG REPORT
+==========================================
+Generated on: Wed Dec 23 08:21:16 UTC 2026
+
+1. FAILED LOGIN ATTEMPTS
+------------------------------------------
+
+2. SUCCESSFUL SSH LOGINS
+------------------------------------------
+
+3. SYSTEM ERRORS
+------------------------------------------
+Dec 23 06:51:06 ubuntu kernel: piix4_smbus 0000:00:01.3: SMBus base address uninitialized - upgrade BIOS or use force_addr=0xaddr
+
+4. WARNING MESSAGES
+------------------------------------------
+Dec 23 06:51:12 ip-10-0-0-201 kernel: kauditd_printk_skb: 169 callbacks suppressed
+Dec 23 06:51:12 ip-10-0-0-201 (acpid)[656]: acpid.service: Referenced but unset environment variable evaluates to an empty string: OPTIONS
+Dec 23 06:51:12 ip-10-0-0-201 (cron)[660]: cron.service: Referenced but unset environment variable evaluates to an empty string: EXTRA_OPTS
+Dec 23 06:51:13 ip-10-0-0-201 (irqbalance)[671]: irqbalance.service: Referenced but unset environment variable evaluates to an empty string: IRQBALANCE_ARGS
+Dec 23 06:51:13 ip-10-0-0-201 kernel: nvme nvme0: using unchecked data buffer
+Dec 23 06:52:23 ip-10-0-0-201 irqbalance[671]: Cannot change IRQ 26 affinity: Permission denied
+Dec 23 06:52:23 ip-10-0-0-201 irqbalance[671]: IRQ 26 affinity is now unmanaged
+Dec 23 07:21:43 ip-10-0-0-201 irqbalance[671]: Cannot change IRQ 25 affinity: Permission denied
+Dec 23 07:21:43 ip-10-0-0-201 irqbalance[671]: IRQ 25 affinity is now unmanaged
+Dec 23 07:52:50 ip-10-0-0-201 kernel: ena 0000:00:05.0: Type was not set for devlink port.
+==========================================
+       LOG MONITORING COMPLETED
+==========================================
